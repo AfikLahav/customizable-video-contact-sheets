@@ -2,6 +2,8 @@
 
 A high-performance contact sheet generator with flexible configuration.
 
+![Example contact sheet](example_contact_sheet.jpg)
+
 ## Requirements
 
 - Python 3.8+
